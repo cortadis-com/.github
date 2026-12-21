@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://docs.cortadis.com
+    about: Guides, the REST and socket reference, and the SDK quickstarts.
+  - name: Security issue
+    url: mailto:security@cortadis.com
+    about: Please report vulnerabilities privately, not as an issue.

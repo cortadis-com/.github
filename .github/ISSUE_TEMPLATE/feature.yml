@@ -1,0 +1,22 @@
+name: Feature
+description: A change to how you build on Cortadis.
+title: "feat: "
+labels: ["feature"]
+body:
+  - type: textarea
+    id: who
+    attributes:
+      label: Who needs this
+      description: What you are building, and the job you are trying to do.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+    validations:
+      required: true
+  - type: textarea
+    id: out
+    attributes:
+      label: What this does not include
