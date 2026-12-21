@@ -1,0 +1,37 @@
+name: Bug
+description: Something in a Cortadis SDK, the schemas or the docs does the wrong thing.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The SDK or package version, and the schemas version if you know it (SCHEMAS_VERSION).
+      placeholder: "@cortadis/sdk 0.1.0, schemas v0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime
+      description: Language and runtime version, and the OS.
+      placeholder: Node 22 on macOS, Python 3.13 on Linux, Go 1.22, Rust 1.94
+  - type: textarea
+    id: repro
+    attributes:
+      label: Smallest code that shows it
+      render: text
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Paste the relevant lines. Leave out tokens (cta_, cdk_), keys and .env values.
+      render: shell
